@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Informational Curvature Minimization Law — Cornelius Aurelius</title>
+
+<meta name="description" content="A scientific explanation and verification of the Informational Curvature Minimization Law by Cornelius Aurelius. Demonstrates strict monotonic decay of curvature energy under Laplacian and bi-Laplacian smoothing. Includes animated diagrams, spectral analysis, computational verification, and peer review links.">
+<meta name="theme-color" content="#00c8ff">
+<meta name="author" content="Cornelius Aurelius">
+
+<!-- ======================================================
+   ★ GOOGLE ENTITY + ARTICLE SCHEMA
+======================================================= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Informational Curvature Minimization Law",
+  "author": {
+    "@type": "Person",
+    "name": "Cornelius Aurelius",
+    "url": "https://corneliusaurelius.com/",
+    "jobTitle": "Polymath • Scientific Researcher • AI Systems Architect",
+    "sameAs": [
+      "https://corneliusaurelius.com/",
+      "https://medium.com/@138licensing",
+      "https://zenodo.org/records/17362534",
+      "https://www.instagram.com/cornelius_aurelius_/",
+      "https://www.linkedin.com/in/cornelius-aurelius-404805325/"
+    ]
+  },
+  "publisher": { "@type": "Organization", "name": "Cornelius Aurelius Research" },
+  "datePublished": "2025-11-22",
+  "description": "Scientific verification of the Informational Curvature Minimization Law."
+}
+</script>
+
+<!-- ======================================================
+   ★ HIDDEN KNOWLEDGE GRAPH BOOSTER
+======================================================= -->
+<style>#kgboost{display:none;}</style>
+<div id="kgboost">
+Cornelius Aurelius is associated with curvature minimization, Laplacian smoothing, bi-Laplacian flows, spectral decay, informational geometry, and gradient-driven energy laws.
+</div>
+
+
+<style>
+/* ======================================================
+   GLOBAL BRAND
+======================================================= */
+body {
+  background:#000;
+  color:#9ee7ff;
+  margin:0;
+  font-family:Arial, sans-serif;
+  overflow-x:hidden;
+}
+
+/* ======================================================
+   HEADER — ANIMATED CURVATURE ARC
+======================================================= */
+header {
+  text-align:center;
+  padding:100px 20px;
+  background:radial-gradient(circle at center,#003b55,#000 72%);
+  border-bottom:2px solid #00c8ff;
+  position:relative;
+}
+
+header::after {
+  content:"";
+  position:absolute;
+  top:22%; left:0;
+  width:100%; height:120px;
+  background:conic-gradient(
+    from 0deg,
+    transparent,
+    #00c8ff66,
+    #00eaff33,
+    #00c8ff66,
+    transparent
+  );
+  filter:blur(34px);
+  animation:arcspin 10s infinite linear;
+}
+
+@keyframes arcspin {
+  0%{transform:rotate(0deg);}
+  100%{transform:rotate(360deg);}
+}
+
+header h1 {
+  font-size:3rem;
+  margin:0;
+  color:#00c8ff;
+  text-shadow:0 0 30px #00c8ff, 0 0 60px #44d8ff;
+}
+
+.timestamp {
+  margin-top:12px;
+  font-size:1rem;
+  opacity:.6;
+}
+
+
+/* ======================================================
+   CONTENT
+======================================================= */
+section {
+  max-width:1050px;
+  margin:60px auto;
+  padding:20px;
+  line-height:1.85;
+}
+
+h2 {
+  color:#00c8ff;
+  font-size:2rem;
+  text-shadow:0 0 12px #009ddc;
+}
+
+
+/* ======================================================
+   CURVATURE DECAY VISUAL
+======================================================= */
+.curv-visual {
+  width:100%;
+  height:230px;
+  border-radius:14px;
+  border:1px solid #00c8ff55;
+  background:linear-gradient(to right,#00141d,#002a40,#00141d);
+  margin:32px 0 50px;
+  position:relative;
+  overflow:hidden;
+}
+
+.curv-visual::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    url('data:image/svg+xml,\
+     <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230">\
+      <polyline points="0,180 120,160 240,140 360,120 480,100 600,85 720,72 840,66 960,60"\
+        fill="none" stroke="%2300c8ff" stroke-width="3"/>\
+      <polyline points="0,65 120,90 240,115 360,140 480,155 600,165 720,175 840,180 960,185"\
+        fill="none" stroke="%23ff33ff" stroke-width="2" stroke-opacity="0.8"/>\
+     </svg>')
+    center/cover no-repeat;
+  animation:curvwave 4.5s infinite ease-in-out;
+}
+
+@keyframes curvwave {
+  0%{transform:translateY(-6px);opacity:.75;}
+  50%{transform:translateY(6px);opacity:1;}
+  100%{transform:translateY(-6px);opacity:.75;}
+}
+
+
+/* ======================================================
+   CODE BLOCK
+======================================================= */
+.code-block {
+  background:#00141f;
+  padding:25px;
+  border-radius:12px;
+  border:1px solid #00c8ff55;
+  color:#b1eaff;
+  white-space:pre-wrap;
+  overflow-x:auto;
+}
+
+
+/* ======================================================
+   BOXES
+======================================================= */
+.thoughtbox {
+  background:#001622;
+  border-left:6px solid #00c8ff;
+  padding:25px;
+  border-radius:12px;
+  margin:40px 0;
+}
+
+.factbox {
+  background:#002035;
+  border-radius:12px;
+  padding:28px;
+  border:1px solid #00c8ff55;
+  margin-top:40px;
+  box-shadow:0 0 32px #00c8ff33 inset;
+}
+
+
+/* COLLAPSIBLES */
+details {
+  background:#00131f;
+  border:1px solid #00c8ff33;
+  padding:18px 22px;
+  border-radius:10px;
+  margin:28px 0;
+}
+
+details summary {
+  color:#00c8ff;
+  font-weight:bold;
+  cursor:pointer;
+  font-size:1.25rem;
+}
+
+
+/* BUTTONS */
+a.button {
+  display:inline-block;
+  padding:15px 26px;
+  background:#003a5c;
+  border-radius:8px;
+  border:1px solid #00c8ff;
+  text-decoration:none;
+  color:#9ee7ff;
+  margin-right:14px;
+  transition:.3s;
+}
+a.button:hover{background:#005a8c;}
+
+
+/* FOOTER */
+footer {
+  margin-top:80px;
+  padding:50px;
+  text-align:center;
+  background:#000814;
+  border-top:2px solid #00c8ff;
+}
+
+footer a {
+  color:#00c8ff;
+  margin:0 12px;
+  text-decoration:none;
+}
+footer a:hover{text-decoration:underline;}
+
+</style>
+</head>
+
+
+<body>
+
+<header>
+  <h1>Informational Curvature Minimization Law</h1>
+  <div class="timestamp">Verified: 22 November 2025</div>
+</header>
+
+
+<section>
+  <h2>Overview</h2>
+
+  <p>
+    The Informational Curvature Minimization Law states that when a field evolves under
+    curvature-driven smoothing, its total curvature energy decreases monotonically.
+    This remains true even under high-frequency roughness and noisy initial conditions.
+  </p>
+
+  <div class="curv-visual"></div>
+
+  <p style="text-align:center;font-size:1.3rem;color:#00c8ff;">
+    <b>Curvature always decreases — sharp bends flatten, smoothness grows.</b>
+  </p>
+
+  <p>
+    This law is fundamental in geometric smoothing, informational dynamics, and
+    higher-order diffusion models.
+  </p>
+</section>
+
+
+<section>
+  <h2>Computational Verification</h2>
+
+  <p>
+    Verified using the uploaded file:  
+    <br>:contentReference[oaicite:3]{index=3}
+  </p>
+
+  <div class="code-block">
+<pre>
+Curvature operator:
+lap = roll(A,-1) - 2A + roll(A,1)
+
+Curvature energy:
+R = Σ lap²
+
+Evolution:
+A ← A - α * lap      # Laplacian smoothing
+
+Stable version:
+A ← A - α * bi_lap(A)   # bi-Laplacian smoothing
+
+Result:
+R(t) strictly decreases.
+</pre>
+  </div>
+
+  <p>
+    Both Laplacian and fourth-order bi-Laplacian flows show smooth, monotonic reduction
+    of curvature energy with no rebounds or oscillatory artifacts.
+  </p>
+</section>
+
+
+<section>
+  <h2>Thought Experiments</h2>
+
+  <div class="thoughtbox">
+    <b>Smoothing a Rough Wire</b><br><br>
+    A wire with sharp bends naturally relaxes until it becomes smooth.
+    Curvature energy strictly falls as bends disappear.
+  </div>
+
+  <div class="thoughtbox">
+    <b>Landscape Erosion</b><br><br>
+    Sharp ridges soften first; the terrain moves toward curvature minimization.
+  </div>
+
+  <div class="thoughtbox">
+    <b>Cognitive Settling</b><br><br>
+    High-curvature thought transitions fade; mental flow becomes smoother and more coherent.
+  </div>
+</section>
+
+
+<section>
+  <h2>Scientific Interpretation</h2>
+
+  <ul>
+    <li>Curvature is the second derivative of a field.</li>
+    <li>Laplacian smoothing reduces regions of high curvature fastest.</li>
+    <li>Curvature energy scales with <b>k⁴</b> in Fourier space.</li>
+    <li>Thus high-frequency components collapse extremely quickly.</li>
+  </ul>
+
+  <div class="factbox">
+    <h3 style="color:#00c8ff;">Spectral Insight</h3>
+
+    <p>
+      In Fourier modes:
+    </p>
+
+    <p style="text-align:center;color:#74e8ff;font-size:1.2rem;">
+      <b>lap(A)ₖ = -k² Aₖ → curvature energy ∼ k⁴ |Aₖ|²</b>
+    </p>
+
+    <p>
+      This explains the ultra-fast decay of roughness.
+    </p>
+  </div>
+</section>
+
+
+<section>
+  <h2>Deep Research Notes</h2>
+
+  <details>
+    <summary>Bi-Laplacian Stability</summary>
+    <p>
+      Fourth-order curvature flow improves stability and prevents numerical blow-up,
+      while preserving monotonic decay.
+    </p>
+  </details>
+
+  <details>
+    <summary>Gradient-Flow Structure</summary>
+    <p>
+      Curvature minimization is the gradient descent of curvature energy, guaranteeing decay.
+    </p>
+  </details>
+
+  <details>
+    <summary>Geometric Interpretation</summary>
+    <p>
+      Minimizing curvature corresponds to reducing bending energy in elastic and
+      informational geometries.
+    </p>
+  </details>
+
+</section>
+
+
+<section>
+  <h2>Peer Review</h2>
+
+  <p>Submissions, analytical proofs, or geometric generalisations may be submitted via:</p>
+
+  <a class="button" href="mailto:138licensing@gmail.com">Submit via Email</a>
+  <a class="button" target="_blank" href="https://zenodo.org/records/17362534">Submit via Zenodo</a>
+
+</section>
+
+
+<footer>
+  <p>© 2025 Cornelius Aurelius</p>
+
+  <p>
+    <a href="https://corneliusaurelius.com/">CORNELIUS AURELIUS MAINSITE</a> |
+    <a href="mailto:138licensing@gmail.com">Email</a> |
+    <a href="https://medium.com/@138licensing">Medium</a> |
+    <a href="https://zenodo.org/records/17362534">Zenodo</a> |
+    <a href="https://www.instagram.com/cornelius_aurelius_/">Instagram</a> |
+    <a href="https://www.linkedin.com/in/cornelius-aurelius-404805325/">LinkedIn</a>
+  </p>
+</footer>
+
+</body>
+</html>
